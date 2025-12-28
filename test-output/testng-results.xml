@@ -1,0 +1,133 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="14" passed="14" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2025-12-27T11:07:33 IST" name="Suite" finished-at="2025-12-27T11:08:26 IST" duration-ms="52486">
+    <groups>
+    </groups>
+    <test started-at="2025-12-27T11:07:33 IST" name="Test" finished-at="2025-12-27T11:08:26 IST" duration-ms="52486">
+      <class name="Testpkg.Cartpagetest">
+        <test-method is-config="true" signature="objmethod()[pri:0, instance:Testpkg.Cartpagetest@302552ec]" started-at="2025-12-27T11:08:16 IST" name="objmethod" finished-at="2025-12-27T11:08:16 IST" duration-ms="4" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- objmethod -->
+        <test-method signature="clickcarticon()[pri:1, instance:Testpkg.Cartpagetest@302552ec]" started-at="2025-12-27T11:08:16 IST" name="clickcarticon" finished-at="2025-12-27T11:08:18 IST" duration-ms="2012" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- clickcarticon -->
+        <test-method is-config="true" signature="objmethod()[pri:0, instance:Testpkg.Cartpagetest@302552ec]" started-at="2025-12-27T11:08:18 IST" name="objmethod" finished-at="2025-12-27T11:08:18 IST" duration-ms="0" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- objmethod -->
+        <test-method signature="clickbuybtn()[pri:2, instance:Testpkg.Cartpagetest@302552ec]" started-at="2025-12-27T11:08:18 IST" name="clickbuybtn" finished-at="2025-12-27T11:08:18 IST" duration-ms="360" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- clickbuybtn -->
+        <test-method is-config="true" signature="objmethod()[pri:0, instance:Testpkg.Cartpagetest@302552ec]" started-at="2025-12-27T11:08:18 IST" name="objmethod" finished-at="2025-12-27T11:08:18 IST" duration-ms="2" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- objmethod -->
+        <test-method signature="fillCheckoutFormTest()[pri:3, instance:Testpkg.Cartpagetest@302552ec]" started-at="2025-12-27T11:08:18 IST" name="fillCheckoutFormTest" finished-at="2025-12-27T11:08:21 IST" duration-ms="2879" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- fillCheckoutFormTest -->
+        <test-method is-config="true" signature="objmethod()[pri:0, instance:Testpkg.Cartpagetest@302552ec]" started-at="2025-12-27T11:08:21 IST" name="objmethod" finished-at="2025-12-27T11:08:21 IST" duration-ms="2" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- objmethod -->
+        <test-method signature="countrydropdown()[pri:4, instance:Testpkg.Cartpagetest@302552ec]" started-at="2025-12-27T11:08:21 IST" name="countrydropdown" finished-at="2025-12-27T11:08:21 IST" duration-ms="350" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- countrydropdown -->
+        <test-method is-config="true" signature="objmethod()[pri:0, instance:Testpkg.Cartpagetest@302552ec]" started-at="2025-12-27T11:08:21 IST" name="objmethod" finished-at="2025-12-27T11:08:21 IST" duration-ms="3" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- objmethod -->
+        <test-method signature="statedropdown()[pri:5, instance:Testpkg.Cartpagetest@302552ec]" started-at="2025-12-27T11:08:21 IST" name="statedropdown" finished-at="2025-12-27T11:08:22 IST" duration-ms="894" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- statedropdown -->
+        <test-method is-config="true" signature="objmethod()[pri:0, instance:Testpkg.Cartpagetest@302552ec]" started-at="2025-12-27T11:08:22 IST" name="objmethod" finished-at="2025-12-27T11:08:22 IST" duration-ms="2" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- objmethod -->
+        <test-method signature="citydropdown()[pri:6, instance:Testpkg.Cartpagetest@302552ec]" started-at="2025-12-27T11:08:22 IST" name="citydropdown" finished-at="2025-12-27T11:08:23 IST" duration-ms="939" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- citydropdown -->
+        <test-method is-config="true" signature="objmethod()[pri:0, instance:Testpkg.Cartpagetest@302552ec]" started-at="2025-12-27T11:08:23 IST" name="objmethod" finished-at="2025-12-27T11:08:23 IST" duration-ms="3" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- objmethod -->
+        <test-method signature="saveandcontinuebtn()[pri:7, instance:Testpkg.Cartpagetest@302552ec]" started-at="2025-12-27T11:08:23 IST" name="saveandcontinuebtn" finished-at="2025-12-27T11:08:26 IST" duration-ms="2281" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- saveandcontinuebtn -->
+        <test-method is-config="true" signature="objmethod()[pri:0, instance:Testpkg.Cartpagetest@302552ec]" started-at="2025-12-27T11:08:26 IST" name="objmethod" finished-at="2025-12-27T11:08:26 IST" duration-ms="0" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- objmethod -->
+        <test-method signature="screenshotTest()[pri:8, instance:Testpkg.Cartpagetest@302552ec]" started-at="2025-12-27T11:08:26 IST" name="screenshotTest" finished-at="2025-12-27T11:08:26 IST" duration-ms="156" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- screenshotTest -->
+      </class> <!-- Testpkg.Cartpagetest -->
+      <class name="Testpkg.Homepagetest">
+        <test-method is-config="true" signature="objmethod()[pri:0, instance:Testpkg.Homepagetest@26794848]" started-at="2025-12-27T11:08:08 IST" name="objmethod" finished-at="2025-12-27T11:08:08 IST" duration-ms="2" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- objmethod -->
+        <test-method signature="urlcheck()[pri:1, instance:Testpkg.Homepagetest@26794848]" started-at="2025-12-27T11:08:08 IST" name="urlcheck" finished-at="2025-12-27T11:08:08 IST" duration-ms="21" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- urlcheck -->
+        <test-method is-config="true" signature="objmethod()[pri:0, instance:Testpkg.Homepagetest@26794848]" started-at="2025-12-27T11:08:08 IST" name="objmethod" finished-at="2025-12-27T11:08:08 IST" duration-ms="3" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- objmethod -->
+        <test-method signature="mousehoverAndClickBudget()[pri:2, instance:Testpkg.Homepagetest@26794848]" started-at="2025-12-27T11:08:08 IST" name="mousehoverAndClickBudget" finished-at="2025-12-27T11:08:12 IST" duration-ms="4560" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- mousehoverAndClickBudget -->
+        <test-method is-config="true" signature="objmethod()[pri:0, instance:Testpkg.Homepagetest@26794848]" started-at="2025-12-27T11:08:12 IST" name="objmethod" finished-at="2025-12-27T11:08:12 IST" duration-ms="2" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- objmethod -->
+        <test-method signature="dropdownTest()[pri:3, instance:Testpkg.Homepagetest@26794848]" started-at="2025-12-27T11:08:12 IST" name="dropdownTest" finished-at="2025-12-27T11:08:12 IST" duration-ms="235" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- dropdownTest -->
+        <test-method signature="bookselect()[pri:4, instance:Testpkg.Homepagetest@26794848]" started-at="2025-12-27T11:08:12 IST" name="bookselect" finished-at="2025-12-27T11:08:15 IST" duration-ms="2606" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- bookselect -->
+        <test-method is-config="true" signature="objmethod()[pri:0, instance:Testpkg.Homepagetest@26794848]" started-at="2025-12-27T11:08:12 IST" name="objmethod" finished-at="2025-12-27T11:08:12 IST" duration-ms="0" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- objmethod -->
+        <test-method is-config="true" signature="objmethod()[pri:0, instance:Testpkg.Homepagetest@26794848]" started-at="2025-12-27T11:08:15 IST" name="objmethod" finished-at="2025-12-27T11:08:15 IST" duration-ms="3" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- objmethod -->
+        <test-method signature="dropdownquantityAndaddtocart()[pri:6, instance:Testpkg.Homepagetest@26794848]" started-at="2025-12-27T11:08:15 IST" name="dropdownquantityAndaddtocart" finished-at="2025-12-27T11:08:16 IST" duration-ms="738" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- dropdownquantityAndaddtocart -->
+      </class> <!-- Testpkg.Homepagetest -->
+      <class name="Testpkg.Logintest">
+        <test-method is-config="true" signature="setup()[pri:0, instance:Testpkg.Logintest@3bf7ca37]" started-at="2025-12-27T11:07:33 IST" name="setup" finished-at="2025-12-27T11:07:44 IST" duration-ms="10824" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method is-config="true" signature="objmethod()[pri:0, instance:Testpkg.Logintest@3bf7ca37]" started-at="2025-12-27T11:07:44 IST" name="objmethod" finished-at="2025-12-27T11:07:44 IST" duration-ms="297" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- objmethod -->
+        <test-method signature="loginTest()[pri:0, instance:Testpkg.Logintest@3bf7ca37]" started-at="2025-12-27T11:07:44 IST" name="loginTest" finished-at="2025-12-27T11:08:08 IST" duration-ms="23058" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- loginTest -->
+      </class> <!-- Testpkg.Logintest -->
+    </test> <!-- Test -->
+  </suite> <!-- Suite -->
+</testng-results>
